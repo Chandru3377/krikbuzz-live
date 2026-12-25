@@ -22,3 +22,7 @@ Push to GitHub, create a Web Service, build `npm install`, start `npm start`, ad
 ## Assumptions and limits
 Demo innings are 5 overs; overs are numbered from 1; "next one" means the neighbouring bucket.
 Replay covers the latest 20,000 balls; older ones are deleted. Only the next over can be predicted. Not built: Redis scaling, innings summary, bonus features.
+
+Live: https://krikbuzz-live-smks.onrender.com
+
+Bonus: voice Ask the match (Chrome), offline last scorecard, wicket alerts while the site is open.
